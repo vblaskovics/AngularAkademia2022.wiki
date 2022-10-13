@@ -49,3 +49,7 @@ Projektek
 | Team 2 | [Link](https://github.com/polgerg/angular-akademia-team-2) | Gergő, Zoli | Gergő, Márk, Flóra | -   | -   |
 | Team 3 | [Link](https://github.com/ettella/AngularAkademiaTeam_3) | Eszti, Márk, Fanni | Eszti, Fanni | -   | -   |
 | Team 4 | [Link](https://github.com/barianviktor/AngularAkademiaTeam4) | Flóra, Freetze, Viktor | Viktor, Freetze | -   | -   |
+
+Naplók
+------
+1. [AngularAcademy_report_week1.xlsx](https://github.com/vblaskovics/AngularAkademia2022/files/9774675/AngularAcademy_report_week1.xlsx)
