@@ -45,7 +45,7 @@ Projektek
 
 | Projekt | Repo | 1.hét | 2.hét | 3.hét | 4.hét |
 | --- | --- | :-: | :-: | :-: | :-: |
-| Team 1 | [Link](https://github.com/Norinot/Angular-Akademia-Team-1) | Bence, Zsófi | -   | -   | -   |
-| Team 2 | [Link](https://github.com/polgerg/angular-akademia-team-2) | Gergő, Zoli | -   | -   | -   |
-| Team 3 | [Link](https://github.com/ettella/AngularAkademiaTeam_3) | Eszti, Márk, Fanni | -   | -   | -   |
-| Team 4 | [Link](https://github.com/barianviktor/AngularAkademiaTeam4) | Flóra, Freetze, Viktor | -   | -   | -   |
+| Team 1 | [Link](https://github.com/Norinot/Angular-Akademia-Team-1) | Bence, Zsófi | Bence, Zsófi, Zoli | -   | -   |
+| Team 2 | [Link](https://github.com/polgerg/angular-akademia-team-2) | Gergő, Zoli | Gergő, Márk, Flóra | -   | -   |
+| Team 3 | [Link](https://github.com/ettella/AngularAkademiaTeam_3) | Eszti, Márk, Fanni | Eszti, Fanni | -   | -   |
+| Team 4 | [Link](https://github.com/barianviktor/AngularAkademiaTeam4) | Flóra, Freetze, Viktor | Viktor, Freetze | -   | -   |
