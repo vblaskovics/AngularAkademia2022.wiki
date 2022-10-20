@@ -45,10 +45,10 @@ Projektek
 
 | Projekt | 1.hét | 2.hét | 3.hét | 
 | --- | :-: | :-: | :-: |
-| Team 1 | [Bence, Zsófi]() | [Bence, Zsófi, Zoli](https://github.com/Norinot/Angular-Akademia-Team-1) | -   | 
-| Team 2 | [Gergő, Zoli]() | [Gergő, Márk, Flóra](https://github.com/polgerg/angular-akademia-team-2) | -   | 
-| Team 3 | [Eszti, Márk, Fanni]() | [Eszti, Fanni](https://github.com/ettella/AngularAkademiaTeam_3) | -   | 
-| Team 4 | [Flóra, Freetze, Viktor]() | [Viktor, Freetze](https://github.com/barianviktor/AngularAkademiaTeam4) | -   | 
+| Team 1 | [Bence, Zsófi](https://github.com/Norinot/Angular-Akademia-Team-1/tree/week-1) | [Bence, Zsófi, Zoli](https://github.com/Norinot/Angular-Akademia-Team-1) | -   | 
+| Team 2 | [Gergő, Zoli](https://github.com/polgerg/angular-akademia-team-2/tree/week1) | [Gergő, Márk, Flóra](https://github.com/polgerg/angular-akademia-team-2) | -   | 
+| Team 3 | [Eszti, Márk, Fanni](https://github.com/ettella/AngularAkademiaTeam_3/tree/week1) | [Eszti, Fanni](https://github.com/ettella/AngularAkademiaTeam_3) | -   | 
+| Team 4 | [Flóra, Freetze, Viktor](https://github.com/floratoth/AngularAkademiaTeam4) | [Viktor, Freetze](https://github.com/barianviktor/AngularAkademiaTeam4) | -   | 
 
 Naplók
 ------
