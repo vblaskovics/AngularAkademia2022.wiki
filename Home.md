@@ -36,19 +36,19 @@ Pontok és szintek
 
 | Pontok és szintek |     |
 | --- | --- |
-| Weak | 0 - 9 |
-| Good | 10 - 18 |
-| Excellent | 19 - 30 |
+| Weak | 0 - 6 |
+| Good | 7 - 13 |
+| Excellent | 14 - 20 |
 
 Projektek
 ---------
 
-| Projekt | Repo | 1.hét | 2.hét | 3.hét | 4.hét |
-| --- | --- | :-: | :-: | :-: | :-: |
-| Team 1 | [Link](https://github.com/Norinot/Angular-Akademia-Team-1) | Bence, Zsófi | Bence, Zsófi, Zoli | -   | -   |
-| Team 2 | [Link](https://github.com/polgerg/angular-akademia-team-2) | Gergő, Zoli | Gergő, Márk, Flóra | -   | -   |
-| Team 3 | [Link](https://github.com/ettella/AngularAkademiaTeam_3) | Eszti, Márk, Fanni | Eszti, Fanni | -   | -   |
-| Team 4 | [Link](https://github.com/barianviktor/AngularAkademiaTeam4) | Flóra, Freetze, Viktor | Viktor, Freetze | -   | -   |
+| Projekt | 1.hét | 2.hét | 3.hét | 
+| --- | :-: | :-: | :-: |
+| Team 1 | [Bence, Zsófi]() | [Bence, Zsófi, Zoli](https://github.com/Norinot/Angular-Akademia-Team-1) | -   | 
+| Team 2 | [Gergő, Zoli]() | [Gergő, Márk, Flóra](https://github.com/polgerg/angular-akademia-team-2) | -   | 
+| Team 3 | [Eszti, Márk, Fanni]() | [Eszti, Fanni](https://github.com/ettella/AngularAkademiaTeam_3) | -   | 
+| Team 4 | [Flóra, Freetze, Viktor]() | [Viktor, Freetze](https://github.com/barianviktor/AngularAkademiaTeam4) | -   | 
 
 Naplók
 ------
