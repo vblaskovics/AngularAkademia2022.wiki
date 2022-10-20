@@ -7,29 +7,29 @@ Product backlog:
 Pontok
 ------
 
-| #   | Név | Hét 2 | Hét 3 | Hét 4 | Összesen |
-| --- | --- | :-: | :-: | :-: | :-: |
-| 1   | Bence | 0   | 0   | 0   | 0   |
-| 2   | Eszti | 0   | 0   | 0   | 0   |
-| 3   | Fanni | 0   | 0   | 0   | 0   |
-| 4   | Flóra | 0   | 0   | 0   | 0   |
-| 5   | Freetze | 0   | 0   | 0   | 0   |
-| 6   | Gergő | 0   | 0   | 0   | 0   |
-| 7   | Márk | 0   | 0   | 0   | 0   |
-| 8   | Viktor | 0   | 0   | 0   | 0   |
-| 9   | Zoli | 0   | 0   | 0   | 0   |
-| 10  | Zsófi | 0   | 0   | 0   | 0   |
+| #   | Név | Hét 2 | Hét 3 | Összesen |
+| --- | --- | :-: | :-: | :-: |
+| 1   | Bence | 0   | 0   | 0   |
+| 2   | Eszti | 0   | 0   | 0    |
+| 3   | Fanni | 0   | 0   | 0    |
+| 4   | Flóra | 0   | 0   | 0    |
+| 5   | Freetze | 0   | 0   | 0    |
+| 6   | Gergő | 0   | 0   | 0    |
+| 7   | Márk | 0   | 0   | 0    |
+| 8   | Viktor | 0   | 0   | 0    |
+| 9   | Zoli | 0   | 0   | 0    |
+| 10  | Zsófi | 0   | 0   | 0   |
 
 Pontozás
 --------
 
-| Pontozás | 1.hét |     | 2.hét |     | 3.hét |     | 4.hét |     |
-| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Pontok | Csapat | Egyéni | Csapat | Egyéni | Csapat | Egyéni | Csapat | Egyéni |
-| Low | -   | -   | 0   | 0   | 0   | 0   | 0   | 0   |
-| Med | -   | -   | 3   | 0   | 2   | 1   | 2   | 2   |
-| High | -   | -   | 6   | 0   | 5   | 2   | 3   | 3   |
-| Elite | -   | -   | 10  | 0   | 7   | 3   | 4   | 5   |
+| Pontozás | 1.hét |     | 2.hét |     | 3.hét |     |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Pontok | Csapat | Egyéni  | Csapat | Egyéni | Csapat | Egyéni |
+| Low | -   | -   | 0   | 0   | 0   | 0   |
+| Med | -   | -   | 2   | 1   | 2   | 2   |
+| High | -   | -  | 5   | 2   | 3   | 3   |
+| Elite | -   | -  | 7   | 3   | 4   | 5   |
 
 Pontok és szintek
 -----------------
